@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoftTech Solutions - Empresa de Software</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-code"></i> SoftTech Solutions</h1>
+                <p>Innovación en Gestión Documental</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="tab-btn active" data-tab="equipo">Nuestro Equipo</a></li>
+                    <li><a href="#" class="tab-btn" data-tab="producto">Producto</a></li>
+                    <li><a href="#" class="tab-btn" data-tab="arquitectura">Arquitectura</a></li>
+                    <li><a href="#" class="tab-btn" data-tab="servicios">Servicios</a></li>
+                    <li><a href="#" class="tab-btn" data-tab="ubicacion">Ubicación</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Pestaña Equipo de Trabajo -->
+        <div id="equipo" class="tab-content active">
+            <h2><i class="fas fa-users"></i> Nuestro Equipo de Trabajo</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Ana García Rodríguez</h3>
+                    <p class="position">CEO & Fundadora</p>
+                    <p class="description">Líder visionaria con 15 años de experiencia en desarrollo de software empresarial y gestión de equipos tecnológicos.</p>
+                    <div class="skills">
+                        <span class="skill">Liderazgo</span>
+                        <span class="skill">Estrategia</span>
+                        <span class="skill">Gestión</span>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Carlos Mendoza López</h3>
+                    <p class="position">CTO & Arquitecto de Software</p>
+                    <p class="description">Experto en arquitecturas de software escalables y tecnologías de gestión documental con enfoque en seguridad.</p>
+                    <div class="skills">
+                        <span class="skill">Java</span>
+                        <span class="skill">Python</span>
+                        <span class="skill">Microservicios</span>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>María Elena Torres</h3>
+                    <p class="position">Full Stack Developer</p>
+                    <p class="description">Desarrolladora especializada en frontend y backend, con experiencia en interfaces intuitivas para sistemas de gestión.</p>
+                    <div class="skills">
+                        <span class="skill">React</span>
+                        <span class="skill">Node.js</span>
+                        <span class="skill">MongoDB</span>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Roberto Silva Herrera</h3>
+                    <p class="position">Especialista en Seguridad</p>
+                    <p class="description">Experto en ciberseguridad y protección de datos, garantizando la integridad de los documentos gestionados.</p>
+                    <div class="skills">
+                        <span class="skill">Ciberseguridad</span>
+                        <span class="skill">Encriptación</span>
+                        <span class="skill">Auditoría</span>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Laura Restrepo Vásquez</h3>
+                    <p class="position">Analista de Negocios</p>
+                    <p class="description">Especialista en análisis de procesos empresariales y optimización de flujos de trabajo para gestión documental.</p>
+                    <div class="skills">
+                        <span class="skill">Análisis de Procesos</span>
+                        <span class="skill">UML</span>
+                        <span class="skill">Optimización</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pestaña Producto -->
+        <div id="producto" class="tab-content">
+            <h2><i class="fas fa-box"></i> DocFlow Pro - Gestión Documental Inteligente</h2>
+            <div class="product-showcase">
+                <div class="product-hero">
+                    <div class="product-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Revoluciona la gestión de documentos en tu empresa</h3>
+                    <p class="product-tagline">Automatización, seguridad y eficiencia en un solo sistema</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature">
+                        <i class="fas fa-search"></i>
+                        <h4>Búsqueda Inteligente</h4>
+                        <p>Encuentra documentos al instante con búsqueda por contenido, metadatos y reconocimiento óptico de caracteres (OCR).</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-lock"></i>
+                        <h4>Seguridad Avanzada</h4>
+                        <p>Encriptación de extremo a extremo, control de acceso granular y trazabilidad completa de todas las acciones.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-workflow"></i>
+                        <h4>Flujos de Aprobación</h4>
+                        <p>Automatiza procesos de revisión y aprobación con flujos personalizables y notificaciones inteligentes.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-cloud"></i>
+                        <h4>Acceso en la Nube</h4>
+                        <p>Disponible desde cualquier dispositivo con sincronización automática y trabajo offline.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-history"></i>
+                        <h4>Control de Versiones</h4>
+                        <p>Historial completo de cambios, comparación de versiones y restauración de documentos.</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-robot"></i>
+                        <h4>IA Integrada</h4>
+                        <p>Clasificación automática, extracción de datos y sugerencias inteligentes de organización.</p>
+                    </div>
+                </div>
+
+                <div class="product-specs">
+                    <h4>Especificaciones Técnicas</h4>
+                    <div class="specs-grid">
+                        <div class="spec">
+                            <strong>Capacidad:</strong>
+                            <span>Ilimitada con escalabilidad automática</span>
+                        </div>
+                        <div class="spec">
+                            <strong>Formatos Soportados:</strong>
+                            <span>PDF, DOC, XLS, PPT, imágenes, audio, video</span>
+                        </div>
+                        <div class="spec">
+                            <strong>Integraciones:</strong>
+                            <span>Office 365, Google Workspace, SAP, Salesforce</span>
+                        </div>
+                        <div class="spec">
+                            <strong>Cumplimiento:</strong>
+                            <span>GDPR, ISO 27001, SOC 2, HIPAA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pestaña Arquitectura -->
+        <div id="arquitectura" class="tab-content">
+            <h2><i class="fas fa-sitemap"></i> Arquitectura del Software</h2>
+            <div class="architecture-container">
+                <div class="star-diagram">
+                    <!-- Líneas conectoras -->
+                    <div class="connector-line" data-connect="top-left"></div>
+                    <div class="connector-line" data-connect="top-right"></div>
+                    <div class="connector-line" data-connect="right"></div>
+                    <div class="connector-line" data-connect="bottom-right"></div>
+                    <div class="connector-line" data-connect="bottom-left"></div>
+                    <div class="connector-line" data-connect="left"></div>
+                    
+                    <div class="star-center">
+                        <i class="fas fa-cogs"></i>
+                        <span>ARQUITECTURA<br>DE SOFTWARE</span>
+                    </div>
+                    
+                    <div class="star-point" data-position="top-left">
+                        <div class="point-content">
+                            <i class="fas fa-server"></i>
+                            <span>Entornos<br>de IT</span>
+                        </div>
+                        <div class="point-description">
+                            <h4>Entornos de IT</h4>
+                            <p>Infraestructura cloud híbrida con contenedores Docker y orchestración Kubernetes para máxima escalabilidad.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="star-point" data-position="top-right">
+                        <div class="point-content">
+                            <i class="fas fa-tags"></i>
+                            <span>Atributos</span>
+                        </div>
+                        <div class="point-description">
+                            <h4>Atributos de Calidad</h4>
+                            <p>Disponibilidad 99.9%, rendimiento optimizado, seguridad de nivel empresarial y mantenibilidad asegurada.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="star-point" data-position="right">
+                        <div class="point-content">
+                            <i class="fas fa-users-cog"></i>
+                            <span>Dinámicas<br>Humanas</span>
+                        </div>
+                        <div class="point-description">
+                            <h4>Dinámicas Humanas</h4>
+                            <p>Interfaces intuitivas, experiencia de usuario centrada en personas y flujos de trabajo colaborativos.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="star-point" data-position="bottom-right">
+                        <div class="point-content">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Seguridad</span>
+                        </div>
+                        <div class="point-description">
+                            <h4>Seguridad</h4>
+                            <p>Autenticación multifactor, encriptación AES-256, auditoría completa y cumplimiento normativo.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="star-point" data-position="bottom-left">
+                        <div class="point-content">
+                            <i class="fas fa-chess"></i>
+                            <span>Estrategias<br>de Negocio</span>
+                        </div>
+                        <div class="point-description">
+                            <h4>Estrategias de Negocio</h4>
+                            <p>Modelo SaaS escalable, integración API-first y análisis de datos para toma de decisiones.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="star-point" data-position="left">
+                        <div class="point-content">
+                            <i class="fas fa-palette"></i>
+                            <span>Diseño</span>
+                        </div>
+                        <div class="point-description">
+                            <h4>Diseño</h4>
+                            <p>Arquitectura de microservicios, patrones DDD, CQRS y diseño responsivo multiplataforma.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pestaña Servicios -->
+        <div id="servicios" class="tab-content">
+            <h2><i class="fas fa-tools"></i> Servicios Tecnológicos</h2>
+            <div class="services-container">
+                <div class="service-category">
+                    <h3><i class="fas fa-laptop-code"></i> Desarrollo de Software</h3>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <h4>Aplicaciones Web Personalizadas</h4>
+                            <p>Desarrollo de sistemas web escalables con tecnologías modernas como React, Angular, Vue.js y backends robustos.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>Aplicaciones Móviles</h4>
+                            <p>Apps nativas e híbridas para iOS y Android, enfocadas en experiencia de usuario y rendimiento.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>Sistemas Empresariales</h4>
+                            <p>ERP, CRM y soluciones empresariales integradas para optimizar procesos de negocio.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-category">
+                    <h3><i class="fas fa-cloud"></i> Servicios en la Nube</h3>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <h4>Migración a la Nube</h4>
+                            <p>Transición segura y eficiente de sistemas legacy a infraestructuras cloud modernas.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>DevOps y CI/CD</h4>
+                            <p>Automatización de despliegues, contenedorización y orquestación de microservicios.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>Monitoreo y Mantenimiento</h4>
+                            <p>Supervisión 24/7, análisis de rendimiento y mantenimiento proactivo de sistemas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-category">
+                    <h3><i class="fas fa-chart-bar"></i> Consultoría y Análisis</h3>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <h4>Auditoría Tecnológica</h4>
+                            <p>Evaluación integral de infraestructura IT y recomendaciones de mejora estratégica.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>Análisis de Procesos</h4>
+                            <p>Optimización de flujos de trabajo y automatización de procesos empresariales.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>Capacitación Técnica</h4>
+                            <p>Formación especializada para equipos en tecnologías emergentes y mejores prácticas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-category">
+                    <h3><i class="fas fa-shield-alt"></i> Seguridad y Cumplimiento</h3>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <h4>Auditoría de Seguridad</h4>
+                            <p>Evaluación de vulnerabilidades y implementación de medidas de protección avanzadas.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>Cumplimiento Normativo</h4>
+                            <p>Implementación de controles para GDPR, HIPAA, SOX y otras regulaciones.</p>
+                        </div>
+                        <div class="service-item">
+                            <h4>Respuesta a Incidentes</h4>
+                            <p>Soporte 24/7 para manejo de incidentes de seguridad y recuperación de desastres.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pestaña Ubicación -->
+        <div id="ubicacion" class="tab-content">
+            <h2><i class="fas fa-map-marker-alt"></i> Nuestra Ubicación</h2>
+            <div class="location-container">
+                <div class="location-info">
+                    <div class="address">
+                        <h3><i class="fas fa-building"></i> Oficinas Principales</h3>
+                        <p><strong>Dirección:</strong> Avenida Tecnológica #123, Torre Empresarial SoftTech</p>
+                        <p><strong>Ciudad:</strong> Medellín, Antioquia, Colombia</p>
+                        <p><strong>Código Postal:</strong> 050021</p>
+                        <p><strong>Teléfono:</strong> +57 (4) 444-5678</p>
+                        <p><strong>Email:</strong> contacto@softtechsolutions.co</p>
+                    </div>
+                    
+                    <div class="office-hours">
+                        <h4><i class="fas fa-clock"></i> Horarios de Atención</h4>
+                        <p><strong>Lunes - Viernes:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Sábados:</strong> 9:00 AM - 2:00 PM</p>
+                        <p><strong>Domingos:</strong> Cerrado</p>
+                    </div>
+                </div>
+
+                <div class="office-layout">
+                    <h3><i class="fas fa-sitemap"></i> Distribución de Puestos</h3>
+                    <div class="floor-plan">
+                        <div class="office-section">
+                            <h4>Oficina Ejecutiva</h4>
+                            <div class="desk">
+                                <i class="fas fa-user-tie"></i>
+                                <div class="desk-info">
+                                    <strong>Ana García - CEO</strong>
+                                    <p>Oficina 101 - Esquina noroeste</p>
+                                    <p>Espacio privado con sala de reuniones adjunta</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="office-section">
+                            <h4>Área de Desarrollo</h4>
+                            <div class="desk">
+                                <i class="fas fa-code"></i>
+                                <div class="desk-info">
+                                    <strong>Carlos Mendoza - CTO</strong>
+                                    <p>Estación de trabajo premium - Zona central</p>
+                                    <p>Configuración de múltiples monitores, acceso directo al servidor</p>
+                                </div>
+                            </div>
+                            <div class="desk">
+                                <i class="fas fa-laptop-code"></i>
+                                <div class="desk-info">
+                                    <strong>María Elena Torres - Full Stack Developer</strong>
+                                    <p>Estación colaborativa - Área de desarrollo</p>
+                                    <p>Espacio abierto para programación en pair y código colaborativo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="office-section">
+                            <h4>Área de Seguridad y Análisis</h4>
+                            <div class="desk">
+                                <i class="fas fa-shield-alt"></i>
+                                <div class="desk-info">
+                                    <strong>Roberto Silva - Especialista en Seguridad</strong>
+                                    <p>Estación segura - Zona protegida</p>
+                                    <p>Acceso restringido, monitores de seguridad y sistemas encriptados</p>
+                                </div>
+                            </div>
+                            <div class="desk">
+                                <i class="fas fa-chart-line"></i>
+                                <div class="desk-info">
+                                    <strong>Laura Restrepo - Analista de Negocios</strong>
+                                    <p>Estación de análisis - Cerca del área de reuniones</p>
+                                    <p>Pizarras colaborativas y acceso a herramientas de modelado</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="office-section">
+                            <h4>Espacios Comunes</h4>
+                            <div class="common-area">
+                                <i class="fas fa-coffee"></i>
+                                <p><strong>Zona de Descanso:</strong> Cafetería con estaciones de trabajo informales</p>
+                            </div>
+                            <div class="common-area">
+                                <i class="fas fa-users"></i>
+                                <p><strong>Sala de Reuniones:</strong> Capacidad para 12 personas con tecnología de videoconferencia</p>
+                            </div>
+                            <div class="common-area">
+                                <i class="fas fa-server"></i>
+                                <p><strong>Centro de Datos:</strong> Servidores y equipos de red en ambiente controlado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 SoftTech Solutions. Todos los derechos reservados.</p>
+            <p>Desarrollado con ❤️ para la innovación en gestión documental</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
